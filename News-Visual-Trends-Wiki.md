@@ -1,0 +1,1 @@
+This is a wiki stub for [sitrends](https://github.com/korobool/vistrends) repo
